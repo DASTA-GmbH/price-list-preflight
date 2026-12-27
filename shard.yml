@@ -1,0 +1,11 @@
+name: price_list_preflight
+version: 0.1.0
+authors:
+  - DASTA GmbH
+description: Validate two supplier price lists and extract comparable EUR prices by SKU.
+homepage: https://www.dasta-gmbh.de/en/insights/price-list-compare/
+license: MIT-0
+crystal: ">= 1.18.0, < 2.0.0"
+targets:
+  price-list-preflight:
+    main: cli/main.cr
